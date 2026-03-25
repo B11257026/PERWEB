@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>羅宇柏 | 國立屏東科技大學 工業管理系</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #064e3b 0%, #065f46 100%); /* 使用屏科大森林綠色調 */
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #fbbf24, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .profile-image {
+            object-fit: cover;
+            object-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 導覽列 -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-xl font-bold text-emerald-900">NPUST <span class="text-emerald-600">IM</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="text-gray-600 hover:text-emerald-600 px-3 py-2 font-medium transition">關於宇柏</a>
+                        <a href="#skills" class="text-gray-600 hover:text-emerald-600 px-3 py-2 font-medium transition">專業技能</a>
+                        <a href="#projects" class="text-gray-600 hover:text-emerald-600 px-3 py-2 font-medium transition">產學專案</a>
+                        <a href="#contact" class="bg-emerald-600 text-white px-5 py-2 rounded-full font-medium hover:bg-emerald-700 shadow-md transition">聯繫我</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首頁區塊 -->
+    <header class="hero-gradient pt-40 pb-24 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-2/3">
+                    <div class="inline-block px-4 py-1 rounded-full bg-white/10 border border-white/20 text-emerald-100 text-sm font-medium mb-6">
+                        國立屏東科技大學 | 工業管理系
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                        我是 <span class="text-gradient">羅宇柏</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-emerald-50 mb-10 max-w-2xl leading-relaxed">
+                        致力於智慧製造與生產優化。結合屏科大實務導向的優良傳統，透過數據分析解決產業界的效率難題。
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#projects" class="bg-yellow-500 hover:bg-yellow-600 text-emerald-950 px-8 py-4 rounded-xl font-bold shadow-lg transition flex items-center">
+                            查看作品集 <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#about" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-4 rounded-xl font-bold transition">
+                            了解更多
+                        </a>
+                    </div>
+                </div>
+                <!-- 右側相框 -->
+                <div class="md:w-1/3 flex justify-center">
+                    <div class="relative w-64 md:w-72 aspect-[3/4]">
+                        <div class="absolute inset-0 bg-yellow-400 rounded-2xl blur-3xl opacity-20 animate-pulse"></div>
+                        <div class="relative bg-white w-full h-full rounded-2xl overflow-hidden border-4 border-white shadow-2xl">
+                            <!-- 羅宇柏個人照片 -->
+                            <img src="received_1494588381344161.jpg" alt="羅宇柏個人照片" class="w-full h-full profile-image">
+                        </div>
+                        <!-- 裝飾標籤 -->
+                        <div class="absolute -bottom-4 -right-4 bg-emerald-600 text-white px-4 py-2 rounded-lg font-bold text-sm shadow-xl border-2 border-white">
+                            YU-PO LUO
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- 裝飾背景文字 -->
+        <div class="absolute bottom-0 right-0 opacity-10 text-[10rem] font-black -mb-10 pointer-events-none">NPUST</div>
+    </header>
+
+    <!-- 關於我 -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-sm font-bold text-emerald-600 tracking-widest uppercase mb-2 text-center md:text-left">Education & Profile</h2>
+                    <h3 class="text-3xl font-bold text-gray-900 mb-6 text-center md:text-left">個人簡介</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        我是羅宇柏，目前就讀於<strong>國立屏東科技大學工業管理系</strong>三年級。身處南台灣重要的科技與農業研發重鎮，我深受學校重視「實務經驗」的薰陶。
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        在系上的專業課程中，我對作業研究 (OR) 與系統模擬展現高度興趣。我擅長利用數位工具對製造現場進行診斷，並透過精實管理的手法提出改善方案，目標是成為一位具備實戰能力的工業工程師。
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 p-6 bg-emerald-50 rounded-2xl">
+                        <div>
+                            <h4 class="font-bold text-emerald-900">就讀學校</h4>
+                            <p class="text-sm text-emerald-700">國立屏東科技大學</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-emerald-900">專業背景</h4>
+                            <p class="text-sm text-emerald-700">工業管理系 (大三)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-sm card-hover text-center border border-gray-100">
+                        <div class="text-emerald-600 text-3xl mb-4"><i class="fas fa-seedling"></i></div>
+                        <h4 class="font-bold mb-2">在地實踐</h4>
+                        <p class="text-xs text-gray-500 font-medium">深入屏東在地產業進行工廠訪談與改善建議</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-sm card-hover mt-8 text-center border border-gray-100">
+                        <div class="text-blue-600 text-3xl mb-4"><i class="fas fa-microchip"></i></div>
+                        <h4 class="font-bold mb-2">智慧製造</h4>
+                        <p class="text-xs text-gray-500 font-medium">結合工業 4.0 趨勢，研究智慧化生產排程</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能區塊 -->
+    <section id="skills" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-16">核心專業能力</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- 管理科學 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-emerald-500 card-hover">
+                    <h4 class="font-bold text-xl mb-4 text-emerald-900">管理科學</h4>
+                    <ul class="space-y-3 text-gray-600 text-sm">
+                        <li>作業研究 (Optimization)</li>
+                        <li>設施規劃與 SLP</li>
+                        <li>生產與作業管理</li>
+                    </ul>
+                </div>
+                <!-- 數據工具 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-blue-500 card-hover">
+                    <h4 class="font-bold text-xl mb-4 text-blue-900">數據工具</h4>
+                    <ul class="space-y-3 text-gray-600 text-sm">
+                        <li>Python 數據分析</li>
+                        <li>Excel VBA 自動化</li>
+                        <li>Minitab 統計軟體</li>
+                    </ul>
+                </div>
+                <!-- 品質管理 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-yellow-500 card-hover">
+                    <h4 class="font-bold text-xl mb-4 text-yellow-900">品質管理</h4>
+                    <ul class="space-y-3 text-gray-600 text-sm">
+                        <li>六標準差與綠帶基礎</li>
+                        <li>SPC 統計製程管制</li>
+                        <li>品管七大手法應用</li>
+                    </ul>
+                </div>
+                <!-- 系統模擬 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-purple-500 card-hover">
+                    <h4 class="font-bold text-xl mb-4 text-purple-900">系統模擬</h4>
+                    <ul class="space-y-3 text-gray-600 text-sm">
+                        <li>FlexSim 3D 模擬</li>
+                        <li>Arena 系統分析</li>
+                        <li>智慧排程策略研究</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 產學專案 -->
+    <section id="projects" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 text-center md:text-left">
+                <h2 class="text-3xl font-bold">專案與實務作品集</h2>
+                <p class="text-gray-500 mt-2">羅宇柏在屏科大求學期間的代表性專案</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="group bg-gray-50 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition border border-gray-100">
+                    <div class="h-48 bg-emerald-100 flex items-center justify-center">
+                        <i class="fas fa-industry text-6xl text-emerald-300"></i>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-emerald-600 font-bold text-xs uppercase tracking-widest">屏東在地產學合作</span>
+                        <h3 class="text-xl font-bold mt-2 mb-4 group-hover:text-emerald-600 transition text-emerald-950">農產加工生產線動線優化</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">協助當地加工廠重新規劃物料流動路徑，減少 20% 搬運距離。</p>
+                    </div>
+                </div>
+                <div class="group bg-gray-50 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition border border-gray-100">
+                    <div class="h-48 bg-yellow-100 flex items-center justify-center">
+                        <i class="fas fa-laptop-code text-6xl text-yellow-300"></i>
+                    </div>
+                    <div class="p-8">
+                        <span class="text-yellow-600 font-bold text-xs uppercase tracking-widest">系統模擬專案</span>
+                        <h3 class="text-xl font-bold mt-2 mb-4 group-hover:text-yellow-600 transition text-yellow-950">物流中心自動化存取系統評估</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">利用 FlexSim 模擬 ASRS 系統，找出進出庫高峰瓶頸點並提出優化方案。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡區塊 -->
+    <section id="contact" class="py-24 bg-emerald-950 text-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8 uppercase tracking-widest">Contact Me</h2>
+            <p class="text-emerald-200 mb-12 max-w-lg mx-auto leading-relaxed">
+                如果您對宇柏的背景或專案有興趣，歡迎隨時聯繫！
+            </p>
+            <div class="inline-flex flex-col md:flex-row gap-6 justify-center">
+                <div class="flex items-center space-x-4 bg-emerald-900/30 px-6 py-4 rounded-xl border border-emerald-800">
+                    <i class="fas fa-envelope text-yellow-400"></i>
+                    <span>yupoLuo@npust.edu.tw</span>
+                </div>
+                <div class="flex items-center space-x-4 bg-emerald-900/30 px-6 py-4 rounded-xl border border-emerald-800">
+                    <i class="fas fa-map-marker-alt text-yellow-400"></i>
+                    <span>屏東縣內埔鄉學府路1號 (NPUST)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="bg-emerald-950 py-10 border-t border-emerald-900/50">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+             <div class="mb-4 text-emerald-500 font-bold text-lg">羅宇柏 | YU-PO LUO</div>
+            <p class="text-emerald-700 text-sm">&copy; 2024 國立屏東科技大學 工業管理系 | 產學合作作業展示</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 64,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
